@@ -8,8 +8,8 @@ Business Analyst and Product Owner focused on Applied AI Engineering. I build Py
 | --- | --- |
 | [Local document assistant](https://github.com/tomsolisesp/local-rag-document-assistant) | Local RAG, hybrid retrieval, PDF evidence and abstention |
 | [Product classification](https://github.com/tomsolisesp/ai-product-classification) | CNN evaluation, per-class errors and human review |
-| [Time-series forecasting](https://github.com/tomsolisesp/beijing-temperature-forecasting) | Seasonal baselines, recurrent models and temporal validation |
-| [Reservation assistant](https://github.com/tomsolisesp/BookingReservas) | Django workflows, tool proposals, confirmation and transactional writes |
+| [Time-series forecasting](https://github.com/tomsolisesp/deep-learning-time-series-forecasting) | Seasonal baselines, recurrent models and temporal validation |
+| [Reservation assistant](https://github.com/tomsolisesp/ai-reservation-agent) | Django workflows, tool proposals, confirmation and transactional writes |
 | [AI evaluation platform](https://github.com/tomsolisesp/ai-evaluation-platform) | LLM response checks, latency, usage and comparison reports |
 
 ## Tools demonstrated in these projects
