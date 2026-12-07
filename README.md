@@ -1,16 +1,19 @@
-## Hi there 👋
+# Tomás Solís
 
-<!--
-**tomsolisesp/tomsolisesp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business Analyst and Product Owner focused on Applied AI Engineering. I build Python projects that connect models to practical product decisions, with explicit evaluation and documented limitations.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Engineering focus |
+| --- | --- |
+| [Local document assistant](https://github.com/tomsolisesp/local-rag-document-assistant) | Local RAG, hybrid retrieval, PDF evidence and abstention |
+| [Product classification](https://github.com/tomsolisesp/ai-product-classification) | CNN evaluation, per-class errors and human review |
+| [Time-series forecasting](https://github.com/tomsolisesp/beijing-temperature-forecasting) | Seasonal baselines, recurrent models and temporal validation |
+| [Reservation assistant](https://github.com/tomsolisesp/BookingReservas) | Django workflows, tool proposals, confirmation and transactional writes |
+| [AI evaluation platform](https://github.com/tomsolisesp/ai-evaluation-platform) | LLM response checks, latency, usage and comparison reports |
+
+## Tools demonstrated in these projects
+
+Python, NumPy, pandas, scikit-learn, TensorFlow/Keras, FastAPI, Django, SQL, local language models, information retrieval and automated testing.
+
+I preserve original experiments, report measured results and distinguish a working prototype from a production deployment. Implementation changes are reviewed through pull requests; read each project's validation report for what actually ran.
